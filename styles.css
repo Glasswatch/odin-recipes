@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1rem;
+  font-style: normal;
+}
+
+p {
+  color: red;
+}
+.header {
+  display: flex;
+  color: white;
+  background-color: black;
+  padding: 10px;
+  justify-content: space-between;
+  align-items: center;
+}
+.header ul {
+  display: flex;
+  list-style-type: none;
+}
+.header li {
+  margin: 5px;
+  list-style-type: none;
+  color: white;
+}
+
+.header a {
+  text-decoration: none;
+  color: white;
+}
+.header a:hover {
+  color: skyblue;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+.content {
+  margin: 5px;
+}
+.content p {
+  text-align: justify;
+}
+.recipe-img {
+  float: left;
+  margin-right: 5px;
+}
+.imgdesc {
+  display: flex;
+}
+.description {
+  margin: 5px;
+}
+.stepslist {
+  list-style-type: none;
+}
